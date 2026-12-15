@@ -6,7 +6,7 @@ export const LIMITS = {
 	maxSizeUpload: 10 * 1024 * 1024,
 	maxSizeRequest: 10 * 1024 * 1024,
 	maxCallsInRequest: 32,
-	maxObjectsInGet: 200,
+	maxObjectsInGet: 10,
 	maxObjectsInSet: 100,
 	maxSizeAttachmentsPerEmail: 20 * 1024 * 1024,
 	/** Email/query never returns more than this many ids per call. */
